@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romantic Hello World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-blobs"></div>
+
+    <button id="music-toggle" class="floating-btn" aria-label="Toggle Music">
+        🎵
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="click-sound">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-software-interface-start-2574.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="glass-card">
+        <header>
+            <select id="language-selector">
+                <option value="zh-TW">🇹🇼 繁體中文</option>
+                <option value="en">🇺🇸 English</option>
+                <option value="ja">🇯🇵 日本語</option>
+                <option value="fr">🇫🇷 Français</option>
+            </select>
+        </header>
+
+        <div class="content">
+            <div id="greeting-icon">💖</div>
+            <h1 id="main-title">你好，世界</h1>
+            <p id="sub-title">願溫柔與你同行。</p>
+            
+            <div class="interaction-area">
+                <input type="text" id="name-input" placeholder="你的名字是？">
+                <button id="say-hello-btn">發送問候</button>
+            </div>
+
+            <div id="result-area" class="hidden">
+                <p id="dynamic-message"></p>
+                <div class="divider"></div>
+                <p id="romantic-quote" class="handwritten"></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

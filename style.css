@@ -1,0 +1,168 @@
+:root {
+    --primary-color: #ff9a9e;
+    --text-color: #5d4e4e;
+    --glass-bg: rgba(255, 255, 255, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.9);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    transition: all 0.4s ease;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); /* 更夢幻的漸層 */
+    overflow: hidden;
+    color: var(--text-color);
+}
+
+/* 漂浮的音樂按鈕 */
+.floating-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-btn:hover {
+    transform: rotate(15deg) scale(1.1);
+}
+
+.playing {
+    animation: spin 3s linear infinite;
+    background: #ff9a9e;
+    color: white;
+}
+
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px); /* 加強模糊 */
+    -webkit-backdrop-filter: blur(16px);
+    border: 2px solid var(--glass-border);
+    border-radius: 30px;
+    padding: 40px;
+    width: 90%;
+    max-width: 480px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+select {
+    background: rgba(255, 255, 255, 0.6);
+    border: none;
+    border-radius: 15px;
+    padding: 8px 12px;
+    outline: none;
+    color: var(--text-color);
+}
+
+#greeting-icon {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    animation: heartbeat 2s infinite;
+}
+
+h1 { margin-bottom: 8px; color: #4a3b3b; }
+p { color: #7a6b6b; margin-bottom: 25px; }
+
+.interaction-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 15px;
+    border: 2px solid transparent;
+    background: rgba(255, 255, 255, 0.7);
+    outline: none;
+}
+
+input:focus {
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(255, 154, 158, 0.3);
+}
+
+button#say-hello-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(45deg, #ff9a9e, #fecfef);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(255, 154, 158, 0.4);
+}
+
+button#say-hello-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 154, 158, 0.6);
+}
+
+/* 結果區域樣式 */
+#result-area {
+    margin-top: 10px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.6);
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0,0,0,0.1), transparent);
+    margin: 15px 0;
+}
+
+/* 浪漫手寫字樣式 */
+.handwritten {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+    color: #d66d75;
+    line-height: 1.4;
+}
+
+.hidden {
+    display: none;
+}
+
+/* 動畫定義 */
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    15% { transform: scale(1.15); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.15); }
+    60% { transform: scale(1); }
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
